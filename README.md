@@ -1,4 +1,4 @@
-# Oneway Experience — Versiunea 01
+# Oneway Experience 
 
 Primul proiect real al website-ului Oneway Experience. Design mobile-first, adaptiv pentru telefon, tabletă și desktop.
 
